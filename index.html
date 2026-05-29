@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfoli | Shohruh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div>
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <h1>Rahmatullayev Shohruh</h1>
+            <ul class="nav-links">
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#skills">Ko'nikmalar</a></li>
+                <li><a href="#projects">Loyihalar</a></li>
+                <li><a href="#contact" class="btn-primary">Aloqa</a></li>
+            </ul>
+        </div>
+    </nav>
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="subtitle">Salom Men Rahmatullayev Shohruh</span>
+                <h1>Frontend<br><span class="gradient-text">Dasturchiman</span></h1>
+                <p>Kod yozishga qiziqamn vaqtim bolganda loyhalar qilamn</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">Loyihalarni ko'rish</a>
+                    <a href="#contact" class="btn-secondary">Bog'lanish</a>
+                </div>
+            </div>
+            <div class="hero-image-slot">
+                <div class="profile-card">
+                    <div class="profile-avatar">SH</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Texnologiyalar</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Web Dev</h3>
+                    <p>HTML, CSS, JavaScript,React,Python</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Asboblar</h3>
+                    <p>Git, GitHub, Netfly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Mening loyihalarim</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                      <h2>loyhalar hali mavjud emas</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <div class="container contact-container">
+            <div class="contact-text">
+                <h2>Birgalikda loyiha <br>yaratamizmi?</h2>
+                <p>Savollaringiz bo'lsa yoki hamkorlik qilmoqchi bo'lsangiz, quyidagi forma orqali yozishingiz mumkin.</p>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Xabar yuborildi!');">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="email" placeholder="Email manzilingiz" required>
+                <textarea placeholder="Xabaringiz..." rows="5" required></textarea>
+                <button type="submit" class="btn-primary">Yuborish</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Portfoli. Barcha huquqlar himoyalangan.</p>
+            <div class="social-links">
+                <a href="#">Telegram</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>
